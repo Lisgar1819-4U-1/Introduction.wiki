@@ -2,7 +2,7 @@
 
 1. If you do not have a github account, please create one first:
   [get your github id](https://github.com)
-2. Once you have your github id, go to [this link](put your assignment link from github classroom here) to create your private repository for this course.  
+2. Once you have your github id, go to [this link](https://classroom.github.com/g/ADbdX_0o) to create your private repository for this course.  
 
 **FOR TEAM NAME USE YOUR REAL NAME.  I need this to identify you.**
 
