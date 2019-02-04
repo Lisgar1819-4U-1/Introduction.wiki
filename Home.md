@@ -6,7 +6,7 @@
 
 ![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-g.png)
 
-3. Go to [Lisgar1819-4U-1](https://github.com/Lisgar1819-4U-1)
+3. Go to [Lisgar1819-4U-2](https://github.com/Lisgar1819-4U-2)
   * You will now see a repository named assignmentName-***your name***.  The repo named after you, is your private repo.  Only you and I can see that repository.  It is what you will use for the rest of this course.
 
 NOTE: I will only look at work in the repos created through the method described above.  If you create your own repository under your account, I will not grade that work.  If you create a **public** repository to host your work that will be a violation of academic policy (ie cheating).
